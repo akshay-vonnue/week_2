@@ -1,0 +1,55 @@
+li:nth-child(2){
+    color: red;
+}
+
+[type="email"]{
+    color: yellowgreen;
+}
+
+article  p {
+    color: chocolate;
+}
+
+.card.featured {
+    background:rgb(0, 255, 34)
+}
+
+h2 + p {
+    background-color: blue;
+}
+
+article p:first-of-type {
+    color: white;
+}
+
+h1:hover{
+    color: red;
+}
+
+input:focus{
+    color: red;
+}
+
+section :first-child{
+    color: green;
+}
+
+section :last-child{
+    color: blue;
+}
+
+h1:before{
+    content: "Heading : ";
+}
+
+h1:after{
+    content: " Task 1";
+}
+
+li:nth-child(3n+1){
+    background-color: aquamarine;
+}
+
+[href^='https']{
+    color: fuchsia;
+}
