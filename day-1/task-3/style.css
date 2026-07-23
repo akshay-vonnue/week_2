@@ -1,0 +1,119 @@
+.box_1{
+    margin: 30px;
+    padding: 2rem;
+    width: 100px;
+    height: 100px;
+    background-color: #ffa600;
+    border: 2px solid red;
+}
+
+.box_2{
+    margin: 19px;
+    padding: 4cqi;
+    width: 100px;
+    height: 100px;
+    background-color: #ff9292;
+    border: 2px solid red;
+}
+.box_3{
+    margin: 6px;
+    padding: 6rem;
+    width: 100px;
+    height: 100px;
+    background-color: #00ff22;
+    border: 3px solid green;
+}
+.box_4{
+    margin: 15px;
+    padding: 8rem;
+    width: 100px;
+    height: 100px;
+    background-color: #2f00ff;
+    border: 3px solid greenyellow;
+}
+.box_5{
+    margin: 32px;
+    padding: 10rem;
+    width: 100px;
+    height: 100px;
+    background-color: #00fdf1;
+    border: 1px solid black;
+}
+.box_6{
+    margin: 30px;
+    padding: 12rem;
+    width: 100px;
+    height: 100px;
+    background-color: #b5dd00;
+    border: 1px solid green;
+}
+.box_7{
+    margin: 2cqmax;
+    padding: 14rem;
+    width: 100px;
+    height: 100px;
+    background-color: #230edb;
+    border: 1px solid pink;
+}
+
+.box_8{
+    margin: 35px;
+    padding: 16rem;
+    width: 100px;
+    height: 100px;
+    background-color: #ff00f2;
+    border: 1px solid blue;
+}
+
+
+.box_9{
+    margin: 19px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #86e4bd;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.box_10{
+    margin: 19px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #86e4bd;
+    box-sizing: content-box;
+    border: 1px solid black;
+}
+
+.box_11{
+    margin-bottom: 60px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #86e4bd;
+}
+
+.box_12{
+    margin-top: 30px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #86e4bd;
+}
+
+.box_13{
+    margin-bottom: 30px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #86e4bd;
+}
+
+.box_14{
+    margin-top: -160px;
+    padding: 9rem;
+    width: 10px;
+    height: 10px;
+    background-color: #0051ff;
+}
