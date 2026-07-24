@@ -1,0 +1,92 @@
+label{
+    width: 180px;
+}
+
+p{
+    display: flex;
+}
+
+input ,select , textarea{
+    flex: 1;
+}
+
+.error-message{
+    visibility: hidden;
+    color: red;
+}
+
+.input-group__input:focus:user-invalid ~ .error-message{
+    visibility: visible;
+}
+
+.error-message-last-name{
+    visibility: hidden;
+    color: red;
+}
+
+.last_nameinput:focus:user-invalid ~ .error-message-last-name{
+    visibility: visible;
+}
+
+.error-message-addressline1{
+    visibility: hidden;
+    color: red;
+}
+
+.addreesline1:focus:user-invalid ~ .error-message-addressline1{
+    visibility: visible;
+}
+
+
+.error-message-addressline2{
+    visibility: hidden;
+    color: red;
+}
+
+.addreesline2:focus:user-invalid ~ .error-message-addressline2{
+    visibility: visible;
+}
+
+input:focus{
+    background-color: rgb(160, 160, 179);
+}
+
+textarea:focus{
+    background-color: rgb(160, 160, 179);
+}
+
+input:user-invalid{
+    outline: none;
+    border-color: red;
+}
+
+textarea:user-invalid{
+    border-color: red;
+}
+
+.button-parent{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.submit-button:hover{
+    background-color: grey;
+    color: white;
+    border: none;
+}
+
+.name {
+    display: flex;
+    justify-content: space-around;
+}
+
+.name input {
+    flex:1
+
+}
+
+@media (width <= 600px){
+    p{
+        flex-direction:column;
+    }
+}
