@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>checkout</title>
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="checkout.css" />
+  </head>
+  <body>
+    <header>
+      <h1>checkout</h1>
+    </header>
+    <main>
+      <form action="example.html">
+        <p>Fields marked * are required</p>
+        <fieldset>
+          <legend>Delivery Address</legend>
+          <div class="name">
+            <label for="first_name">First name :*</label>
+            <input
+              type="text"
+              id="first_name"
+              class="input-group__input"
+              required
+            />
+            <p class="error-message">Please fill out this field</p>
+
+            <label for="last_name">Last name :*</label>
+            <input type="text" id="last_name" class="last_nameinput" required />
+            <p class="error-message-last-name">Please fill out this field</p>
+          </div>
+          <p>
+            <label for="address-1">Address line 1 :*</label>
+            <textarea name="address-1" id="address-1" class="addreesline1" required></textarea>
+            <p class="error-message-addressline1">Please fill out this field</p>
+          </p>
+          <p>
+            <label for="address-2">Address line 2 :*</label>
+            <textarea name="address-2" id="address-2" class="addreesline2" required></textarea>
+            <p class="error-message-addressline2">Please fill out this field</p>
+          </p>
+          <p>
+            <label for="city">City :</label>
+            <input type="text" id="city" />
+          </p>
+          <p>
+            <label for="postcode">PostCode :*</label>
+            <input type="text" maxlength="6" id="postcode" required />
+          </p>
+          <p class="select-country">
+            <label for="country">Country :*</label>
+            <select name="delivery_country" id="country" required>
+              <option value="">Select a country</option>
+              <option value="India">India</option>
+              <option value="Argentina">Argentina</option>
+              <option value="Australia">Australia</option>
+              <option value="Brazil">Brazil</option>
+              <option value="Canada">Canada</option>
+              <option value="China">China</option>
+              <option value="France">France</option>
+              <option value="Germany">Germany</option>
+              <option value="Indonesia">Indonesia</option>
+              <option value="Italy">Italy</option>
+              <option value="Japan">Japan</option>
+              <option value="Mexico">Mexico</option>
+              <option value="Russia">Russia</option>
+              <option value="Saudi">Saudi Arabia</option>
+              <option value="southAfrica">South Africa</option>
+              <option value="Southk">South Korea (Republic of Korea)</option>
+              <option value="Turkey">Türkiye (Turkey)</option>
+              <option value="UK">United Kingdom</option>
+              <option value="UnitedStates">United States</option>
+            </select>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Payment Details</legend>
+          <p>
+            <label for="cardno">Card no :*</label>
+            <input type="text" id="cardno" maxlength="16" required />
+          </p>
+          <p>
+            <label for="expiry">Expiry date :*</label>
+            <input type="month" id="expiry" required />
+          </p>
+          <p>
+            <label for="cvv">CVV :*</label>
+            <input
+              type="password"
+              id="cvv"
+              maxlength="4"
+              title="3 or 4 digits on the back of your card"
+              required
+              aria-describedby="tooltip"
+            />
+            <small id="tooltip">3 or 4 digits on the back of your card</small>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Order Notes :</legend>
+          <p>
+            <label for="note">Note (optional):</label>
+            <textarea name="note" id="note" maxlength="500"></textarea>
+          </p>
+        </fieldset>
+        <div class="button-parent">
+          <button type="submit" class="submit-button">Submit</button>
+          <button type="button" class="cancel-button">Cancel</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
