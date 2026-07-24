@@ -1,0 +1,71 @@
+a:hover{
+    color:red;
+}
+
+/* focus - applies styles to element on all interactions */
+/* focus-visible - focus visible while on keyboard or screen reader */
+
+a:focus-visible{
+    background-color: green;
+    color: white;
+}
+
+#custom_checkbox{
+    appearance: none;
+}
+
+/*
+Source - https://stackoverflow.com/a/55858496
+Posted by Nisharg Shah
+Retrieved 2026-07-23, License - CC BY-SA 4.0
+*/
+
+input[type="checkbox"] {
+  appearance: none;
+}
+
+label:before{
+    content: "X";
+}
+
+input[type="checkbox"]:checked + label::before {
+  content: "\2713";
+}
+
+ol{
+    counter-reset: section;
+}
+
+li{
+    counter-increment: section;
+}
+
+li::before{
+    content: "Count" counter(section);
+}
+
+.tooltip-trigger {
+  position: relative;
+  cursor: pointer;
+}
+
+.tooltip-trigger::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+
+  background-color: #df1515;
+  color: #fff;
+  white-space: nowrap;
+
+  opacity: 0;
+  visibility: hidden;
+  z-index: 10;
+}
+
+.tooltip-trigger:hover::after,
+.tooltip-trigger:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+}
