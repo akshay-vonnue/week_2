@@ -1,0 +1,144 @@
+.container{
+    width: 400px;
+    border: 1px solid black;
+    display: flex;
+}
+
+.box_1{
+    font-size: x-large;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 0, 242);
+    margin: 2px;
+}
+
+.box_2{
+    font-size: x-large;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(43, 144, 226);
+    margin: 2px;
+}
+
+.box_3{
+    font-size: x-large;
+    width: 50px;
+    height: 50px;
+    background-color: blueviolet;
+    margin: 2px;
+}
+.box_4{
+    font-size: x-large;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(73, 226, 43);
+    margin: 2px;
+}
+.box_5{
+    font-size: x-large;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(226, 43, 43);
+    margin: 2px;
+
+}
+
+.container .box_1 {
+    flex-grow: 0;
+}
+
+.container .box_2 {
+    flex-grow: 1;
+}
+
+.container .box_3 {
+    flex-grow: 2;
+}
+
+.container .box_4 {
+    flex-grow: 1;
+}
+
+.container .box_5 {
+    flex-grow: 0;
+}
+
+.shrink_container{
+    width: 200px;
+    border: 1px solid black;
+    display: flex;
+}
+
+.shrink_container .box_1 .box_2 .box_3{
+    width: 250px;
+    flex-shrink: 1;
+}
+
+.shrink_container .box_4 {
+    width: 250px;
+    flex-shrink: 1.5;
+}
+
+.shrink_container .box_5{
+    width: 250px;
+    flex-shrink: 2;
+}
+
+.basis_container{
+    height: 200px;
+    width: 500px;
+    border: 1px solid black;
+    display: flex;
+}
+
+.basis_container .box_1{
+    flex-basis: 0;
+}
+
+.basis_container .box_2{
+    flex-basis: auto;
+}
+
+.basis_container .box_3{
+    flex-basis: 200px;
+}
+
+.basis_container .box_4{
+    flex-basis: 33.333%;
+    flex-grow: 1;
+}
+
+.order_container{
+    display: flex;
+}
+
+.order_container .box_1{
+    order: 5;
+}
+
+.order_container .box_2{
+    order: 1;
+}
+
+.order_container .box_3{
+    order: 3;
+}
+
+.order_container .box_4{
+    order: 2;
+}
+
+.order_container .box_5{
+    order: 4;
+}
+
+
+.alignself_container{
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.alignself_container .box_1{
+    align-self: center;
+}
