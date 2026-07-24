@@ -1,0 +1,109 @@
+/* assumptions and results without inline styling */
+
+
+/* (0,0,0,0) */
+/* assumption:
+    - will not be applied because of the lowest priority
+    - will work if no other styling is applied */
+* {
+    color:teal
+}
+
+/* (0,0,1,0) */
+*.hclass1{
+    color: rgb(226, 255, 167);
+}
+
+/* (0,0,1,0) */
+[title="specificity-heading"]{
+    color: aliceblue;
+    background-color: red;
+}
+
+/* (0,0,1,1) */
+h1 .hclass1 {
+    color: white;
+}
+
+/* (0,0,1,0) */
+h1 [title]{
+    color: dodgerblue;
+    background-color: darkblue;
+}
+
+/* (0,1,0,1) */
+#heading h1{
+    color: rgb(0, 0, 0);
+    background-color: orange;
+}
+
+/* assumption:
+    - will not work if there are no id selectors.
+   Result:
+    /* - the border was applied because it was specified only on this selector with no competition. */
+/* (0,0,1,0) */
+.hclass1 {
+    color: red;
+    background-color: orange;
+    border: 3px solid gray;
+    padding: 2rem;
+}
+
+/* (0,0,0,2) */
+body > h1 {
+    color: red;
+    background: rebeccapurple;
+}
+
+/* the h1 took bg-color as green because of the high  priority specificity of id */
+/* (0,1,0,0) */
+#heading{
+    color: rgb(170, 255, 0);
+    background-color: green;
+}
+
+/* (0,1,0,0) */
+#heading :hover{
+    background-color: rgb(8, 56, 88);
+    color: chartreuse;
+}
+
+/* (0,0,1,0) */
+.hclass1 :hover{
+    background-color: chartreuse;
+}
+
+
+/* (0,0,1) */
+h:hover {
+    color:cadetblue
+}
+
+/* (0,0,1) */
+h1{
+    color: aqua;
+}
+
+/* (1,0,1) */
+h1 #heading {
+    color: #000;
+}
+
+/* (2,0,1) */
+#container #heading h1 {
+    color: red;
+}
+
+/* the font took darksalmon because the values of class and element specifity scored a higher value. */
+/* (1,2,2) */
+h1[class]#heading.hclass1 {
+    color:darksalmon
+}
+
+
+/* (1,0,0,0,0) */
+/* result: */
+    /* the !important tag overwrite everyother style */
+h1 { 
+    color: blue !important;
+}
