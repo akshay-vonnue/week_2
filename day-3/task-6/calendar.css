@@ -1,0 +1,74 @@
+.calendar-container{
+    display: grid;
+    grid-template-columns: repeat(8,90px);
+    gap: 1rem;
+}
+
+.day-cell{
+    background-color: goldenrod;
+}
+
+.day-item{
+    text-align: center;
+    border: 1px dotted black;
+    padding: 10px;
+}
+
+.day-item-1{
+    grid-column-start: 4;
+    border: 1px dotted black;
+    text-align: center;
+    padding: 10px;
+}
+
+.holiday{
+    background-color: red;
+    color: rgb(255, 255, 255);
+}
+
+.today::before{
+    border-radius: 50%;
+    background: rgb(44, 6, 211);
+    content: '25';
+    height: 5px;
+    width: 5px;
+    padding: 8px;
+}
+
+.week{
+    text-align: center;
+    border: 1px dotted black;
+    padding: 10px;
+    background-color: darkolivegreen;
+    color: yellowgreen;
+}
+
+.week1{
+    grid-column-start: 1;
+    text-align: center;
+    border: 1px dotted black;
+    padding: 10px;
+    background-color: darkolivegreen;
+    color: yellowgreen;
+}
+
+@media (width<=480px){
+    .week{
+        display: none;
+    }
+    .week1{
+        display: none;
+    }
+    .day-cell{
+        display: none;
+    }
+    .calendar-container{
+        grid-template-columns: 90px;
+    }
+    .day-item-1{
+        grid-column: 1/-1;
+    }
+    .day-item{
+        grid-column: 1/-1;
+    }
+}
