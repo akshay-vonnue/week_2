@@ -1,0 +1,80 @@
+*{
+    padding: 2rem;
+}
+
+.grid-container-1{
+    display: grid;
+    grid-template-columns: 200px 200px;
+    grid-template-rows: 200px 200px;
+    gap: 1em;
+}
+
+.grid-container-2{
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-rows:  50% 50%;
+    gap: 1rem;
+}
+
+.grid-container-3{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    gap: 1em;
+}
+
+.grid-container-4{
+    display: grid;
+    grid-template-columns: 100px auto 100px;
+    gap: 1em;
+}
+
+.grid-container-5{
+    display: grid;
+    grid-template-columns: 100px minmax(200px ,1fr) 100px;
+    gap: 1em;
+}
+
+.grid-container-6{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1em;
+}
+
+.grid-container-7{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 1em;
+}
+
+.implicit-grid-container{
+    display: grid;
+    grid-template-columns: 50px 50px;
+    grid-template-rows: 50px 50px;
+    grid-auto-rows: minmax(100px,auto);
+    gap: 1em;
+
+}
+
+.col-row-gap-container{
+    display: grid;
+    grid-template-columns: 70px 70px;
+    grid-template-rows: 70px 70px;
+    column-gap: 4rem;
+    row-gap: 2rem;
+
+}
+
+.item{
+    background-color: green;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    padding: 1rem;
+}
+
+.space{
+    margin: 2rem;
+    font-size: larger;
+    font-weight: bolder;
+}
