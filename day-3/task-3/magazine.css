@@ -1,0 +1,103 @@
+.grid-container{
+    display: grid;
+    grid-template-columns:200px 200px 200px 200px;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "header header header header"
+    "nav nav nav nav"
+    "sidebar hero hero hero"
+    "sidebar article_1 article_2 ads"
+    "footer footer footer footer"
+    ;
+    gap: 1rem;
+
+}
+
+.item{
+    background-color: red;
+    padding: 2rem;
+}
+
+.item_1{
+    background-color: aquamarine;
+    grid-area:header;
+}
+
+.item_2{
+    text-align: center;
+    background-color: cornflowerblue;
+    color: white;
+    grid-area: nav;
+}
+
+.item_2 a {
+    text-decoration: none;
+    color: white;
+    gap: 1rem;
+}
+
+.item_3{
+    grid-area: sidebar;
+    background-color: darkgreen;
+}
+
+.item_4{
+    background-color: black;
+    color: white;
+    grid-area: hero; 
+}
+
+.item_5{
+    grid-area: article_1;
+    background-color: grey;
+}
+
+.item_6{
+    grid-area: article_2;
+    background-color: grey;
+}
+
+.item_7{
+    background-color: rgb(0, 53, 122);
+    grid-area: ads;
+}
+
+.item_8{
+    grid-area: footer;
+    background-color: forestgreen;
+}
+
+@media (width <= 900px){
+    .grid-container{
+        grid-template-columns: 200px 200px;
+        grid-template-rows: auto;
+        grid-template-areas: 
+        "header header"
+        "nav nav"
+        "sidebar sidebar"
+        "hero hero"
+        "article_1 article_2"
+        "ads ads"
+        "footer footer"
+        ;
+        /* background-color: aqua; */
+    }
+}
+
+@media (width <= 600px){
+    .grid-container{
+        grid-template-columns: 200px 200px;
+        grid-template-rows: auto;
+        grid-template-areas: 
+        "header header"
+        "nav nav"
+        "sidebar sidebar"
+        "hero hero"
+        "article_1 article_1"
+        "article_2 article_2"
+        "ads ads"
+        "footer footer"
+        ;
+        /* background-color: rgb(0, 0, 0); */
+    }
+}
