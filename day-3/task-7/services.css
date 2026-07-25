@@ -1,0 +1,105 @@
+header{
+    background-color: cornflowerblue;
+}
+
+nav{
+    display: grid;
+    grid-template-columns: repeat(6,200px);
+    align-items: center;
+}
+
+nav  a{
+    text-decoration: none;
+    color: white;
+}
+
+body{
+    background-color: rgb(222, 225, 231);
+}
+
+.article-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 2rem;
+}
+
+.article-container h1{
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.article-container article{
+    background-color: cornflowerblue;
+    gap: 1rem;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.article-container article a {
+    text-decoration: none;
+    color: white;
+}
+
+.comparison-table{
+    text-align: center;
+    display: grid;
+}
+
+.comparison-table h2{
+    color: cornflowerblue;
+}
+
+tbody>tr>:nth-child(3){
+    border-radius: 1rem;
+    background-color: white;
+    color:rgb(73, 76, 233)
+}
+
+thead>tr>:nth-child(3){
+    border-radius: 1rem;
+    background-color: white;
+    color:rgb(73, 76, 233)
+}
+
+table{
+    border: 1px solid black;
+    border-radius: 1rem;
+    background-color: cornflowerblue;
+    color: white;
+}
+
+table caption{
+    font-size: larger;
+}
+
+footer{
+    display: grid;
+    place-items: center;
+}
+
+footer div{
+    display: grid;
+    place-items: center;
+}
+
+.calltoaction{
+    display: grid;
+    place-items: center;
+    margin: 1rem;
+    text-align: end;
+}
+
+
+@media(width<=768px){
+    .article-container{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (width<=480px) {
+    .article-container{
+        grid-template-columns: 1fr;
+    }
+}
+
