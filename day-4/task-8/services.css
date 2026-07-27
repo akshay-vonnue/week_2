@@ -103,3 +103,8 @@ footer div{
     }
 }
 
+@media print{
+    header , footer , a{
+        display: none !important;
+    }
+}

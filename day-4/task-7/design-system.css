@@ -109,8 +109,6 @@ table a {
 
 
 
-
-
 @media (prefers-color-scheme: dark) {
     :root{
         --color-primary-shade1:rgb(0, 247, 255);
@@ -123,10 +121,7 @@ table a {
     --color-primary-shade1:rgb(5, 162, 168);
     --color-primary-shade2:rgb(48, 223, 60);
     --text-dark:black;
-    .toogle-label{
-        content: 'hi there';
     }
-}
 }
 
 @media(prefers-color-scheme: light){
@@ -141,5 +136,5 @@ table a {
     --color-primary-shade1:rgb(0, 247, 255);
     --color-primary-shade2:rgb(48, 97, 223);
     --text-dark:white;
-}
+    }
 }
