@@ -1,0 +1,120 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+:focus{
+    animation-name: focus-ring;
+    border-radius: 2rem;
+    outline: 0px solid deeppink;
+    position: relative;
+    animation: focus-ring 1s infinite ;
+}
+
+body > div{
+    margin: 2rem;
+}
+
+.box{
+    background-color: rgb(123, 255, 0);
+    width: 60px;
+    height: 60px;
+}
+
+.box{
+    animation:demo 2s linear infinite alternate
+}
+
+.btn {
+    transition: transform 180ms cubic-bezier(0.42, 0, 0.58, 1);
+    background-color: white;
+    color: #000;
+}
+
+.btn:hover {
+    transform: translateY(-32px);
+}
+
+.easebox{
+    animation-timing-function:ease;
+}
+
+.easeinbox{
+    animation-timing-function:ease-in;
+}
+
+.easeoutbox{
+    animation-timing-function:ease-out;
+}
+.easeinoutbox{
+    animation-timing-function:ease-in-out;
+}
+
+.card {
+    border: 1px solid white;
+    width: 20rem;
+    height: 10rem;
+    color: white;
+    border-radius: 1rem;
+    padding: 20px;
+    background-color: white;
+    color: #000;
+}
+
+.card h1{
+    text-align: center;
+    transform: translateX(-40rem);
+    transition: 0.5s;
+}
+
+.card p{
+    transform: translateX(-40rem);
+    transition:1s 50ms;
+}
+
+.card button{
+    transform: translateX(-40rem);
+    transition: 1s 100ms;
+    background-color: #000;
+    color: white;
+}
+
+.card:hover{
+    h1{
+        transform: translateX(0px);
+    }
+    p{
+        transform: translateX(0px);
+    }
+    button{
+        transform: translateX(0px);
+    }
+}
+
+
+@keyframes demo{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(200px);
+    }
+}
+
+@keyframes focus-ring {
+    0%{
+        outline: 2px solid rgb(255, 162, 212);
+    }
+    25%{
+        outline: 2px solid rgb(235, 149, 195);
+    }
+    50%{
+       outline: 2px solid rgb(223, 87, 159); 
+    }
+    75%{
+        outline: 2px solid rgb(219, 64, 147);
+    }
+    100%{
+        outline: 2px solid deeppink;
+    }
+}
