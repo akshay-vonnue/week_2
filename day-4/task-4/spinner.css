@@ -1,0 +1,115 @@
+*{
+    box-sizing: border-box;
+    margin-left: 2rem;
+}
+
+main > div{
+    margin-top: 3rem;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skeleton {
+    border: 1px solid black;
+	column-gap: 2rem;
+	background: #FFF;
+	padding: 1.5rem;
+    width: 60rem;
+    height: 10rem;
+    border-radius: 1rem;
+}
+
+.content {
+    border-radius: 1rem;
+	background: #EDEDED;
+	height: 100%;
+}
+
+.bell:hover{
+    animation: ring 1s linear infinite alternate;
+}
+
+
+@keyframes ring{
+    0%{
+        transform: rotate(-45deg);
+    }
+    100%{
+        transform: rotate(45deg);
+    }
+}
+
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes shimmer{
+    0%{
+        background-position: 100% 100%;
+    }
+    100%{
+        background-position: 0 0;
+    }
+}
+
+@keyframes card{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes fade{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+@media(prefers-reduced-motion: no-preference){
+    .spinner{
+        border: 2px solid deeppink;
+        width: 30px;
+        height: 30px;
+        border-radius: 5px;
+        animation: rotate 1s linear infinite;
+    }
+
+    .shimmer {
+	    background: linear-gradient(
+	    	60deg,
+	    	#f1ecec 30%,
+	    	#DCDCDC 50%,
+	    	#EDEDED 70%
+	    );
+	    background-size: 400%;
+	    animation: shimmer 1.5s infinite linear alternate;
+    }
+
+    .card{
+        background-color: cornflowerblue;
+        width: 10rem;
+        height: 10rem;
+        border-radius: 1rem;
+        animation: card 2s linear;
+        transform: translateY(-20px);
+    }
+
+    .visible{
+        animation: fade 4s linear;
+    }
+}
