@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+header{
+    background-color: cadetblue;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    width: 100%;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+main h1{
+    color: cadetblue;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.development-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1rem;
+    background-color: antiquewhite;
+}
+
+.development-grid figure{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 1rem;
+    gap: 1rem;
+}
+
+.social{
+    display: none;
+}
+
+.development-grid:hover{
+    .social{
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        animation: social-icons 1s linear;
+    }
+}
+
+.development-grid figure:hover{
+    box-shadow: 10px 10px 5px grey;
+    transform: translateY(-12px);
+}
+
+section h2 {
+    text-align: center;
+}
+
+.filter{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+#dev:target ~ .ops{
+    display: none;
+}
+
+section:not(:target){
+    display: none;
+}
+
+.dev:target{
+    display: grid;
+}
+
+.ops:target{
+    display: grid;
+}
+
+@keyframes social-icons{
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+@media (width<=768px) {
+    .development-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(width<=480px){
+    .development-grid{
+        grid-template-columns: 1fr;
+    }
+}

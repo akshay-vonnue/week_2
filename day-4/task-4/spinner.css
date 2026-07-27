@@ -13,6 +13,34 @@ main{
     align-items: center;
 }
 
+.spinner{
+        border: 2px solid deeppink;
+        width: 30px;
+        height: 30px;
+        border-radius: 5px;
+        /* animation: rotate 1s linear infinite; */
+    }
+
+    .shimmer {
+	    background: linear-gradient(
+	    	60deg,
+	    	#f1ecec 30%,
+	    	#DCDCDC 50%,
+	    	#EDEDED 70%
+	    );
+	    background-size: 400%;
+	    /* animation: shimmer 1.5s infinite linear alternate; */
+    }
+
+    .card{
+        background-color: cornflowerblue;
+        width: 10rem;
+        height: 10rem;
+        border-radius: 1rem;
+        animation: card 2s linear;
+        /* transform: translateY(-20px); */
+    }
+
 .skeleton {
     border: 1px solid black;
 	column-gap: 2rem;
@@ -30,7 +58,7 @@ main{
 }
 
 .bell:hover{
-    animation: ring 1s linear infinite alternate;
+    /* animation: ring 1s linear infinite alternate; */
 }
 
 
