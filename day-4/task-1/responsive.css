@@ -2,8 +2,22 @@ body{
     background-color: white;
 }
 
+header{
+    display: flex;
+}
+
 nav p{
         display: none;
+}
+
+.nav-1{
+    height: 100%;
+    background-color: red;
+}
+
+.nav-1 div{
+    display: flex;
+    flex-direction: column;
 }
 
 .nav-item{
@@ -20,7 +34,8 @@ nav p{
 .grid-container{
     display: grid;
     grid-template-columns: 1fr;
-    background-color: red;
+    gap: 2rem;
+    margin-top: 4rem;
 }
 
 
@@ -50,6 +65,9 @@ nav p{
     .nav-1{
         display: flex;
         justify-content: space-between;
+    }
+    header{
+        display: block;
     }
 }
 
